@@ -1,4 +1,5 @@
 ## Unikube Logos for Web
+[Unikube icon full colour .png]
 
 ### Unikube logo full colour .png
 
@@ -14,4 +15,5 @@
 ![](https://github.com/unikubehq/marketing/blob/main/logos/Unikube-Logo-Icon.png)
 
 ### Unikube icon full colour .svg
+[[Unikube Logo|Unikube icon full colour .png]]
 ![](https://github.com/unikubehq/marketing/blob/main/logos/Unikube-Logo-Icon.svg)
